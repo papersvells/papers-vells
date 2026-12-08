@@ -8,11 +8,12 @@ Arxiu de premsa antiga catalana (1899–1938). Web estàtica feta amb **Hugo**, 
 `rel=canonical`, `og:url`, `og:image`, els enllaços absoluts de CSS/JS/imatges i les
 URL del `sitemap.xml` i de l'`index.xml`.
 
-## Com buildar
+## Compilació local
+
+Executa les ordres des de l'arrel del repositori:
 
 ```bash
-cd /home/victor/Papers\ Vells\ 2.0/web/papersvells
-hugo          # build a public/
+hugo --minify # genera el lloc a public/
 hugo server   # servidor local
 ```
 
@@ -39,10 +40,10 @@ El lloc es publica amb GitHub Actions, no amb una branca `gh-pages`. La configur
 commits locals pendents). GitHub Pages es desplega automàticament amb el push a
 `origin/main`.
 
-```bash
-git push          # o bé:
-../pujar-a-github.sh   # git add + commit + push (script de desplegament)
-```
+Abans de fer un commit, revisa `git status --short` i `git diff --cached`.
+Prepara només els fitxers de la tasca amb `git add -- <fitxers>` i puja el commit
+amb `git push`. Evita `../pujar-a-github.sh`: fa `git add .` i pot incloure fitxers
+locals aliens a la tasca.
 
 ## Domini, canonical i redireccions
 
@@ -59,11 +60,16 @@ git push          # o bé:
 
 ### Redirecció de `www` → àpex
 
-La redirecció de `https://www.papersvells.cat/` a `https://papersvells.cat/` està
-configurada a GitHub Pages: la comprovació actual respon `301` cap al domini
-canònic. Després de canvis de domini, comprova també les URL profundes i les
-cadenes de consulta.
+GitHub Pages redirigeix `www` al domini canònic amb un `301`. Per comprovar
+que es conserven el camí i la consulta:
 
+```bash
+curl -sSI 'https://www.papersvells.cat/cerca/?q=pla'
+```
+
+`static/_redirects` i `static/_headers` són fitxers heretats. No hi confiïs
+per configurar el desplegament actual; per exemple, `/el-diari/` respon `404`
+tot i que `_redirects` hi declara un `301` cap a `/projecte/`.
 
 ## Documentació de Hugo (Context7)
 
@@ -85,38 +91,37 @@ pugui haver canviat la sintaxi. Si una dada no hi apareix, digues-ho.
 papersvells/
 ├── hugo.toml                  # Configuració del lloc
 ├── content/                   # TOT el contingut
-│   ├── *.md                   # 298 articles (arrel directa, NO en subcarpetes)
-│   ├── autors/                # 101 autors, cadascun amb _index.md
-│   │   └── <nom-slug>/_index.md
-│   ├── publicacions/          # 35 publicacions, cadascuna amb _index.md
-│   │   └── <nom-slug>/_index.md
+│   ├── *.md                   # Articles (a l'arrel de content/)
+│   ├── autors/                # Fitxes d'autors, cadascuna amb _index.md
+│   ├── publicacions/          # Fitxes de publicacions, cadascuna amb _index.md
 │   ├── categoria/, questions/ # Altres taxonomies (amb _index.md)
 │   ├── cronologia/_index.md   # Pàgina del timeline
-│   ├── projecte/_index.md      # Pàgina estática "El Projecte"
-│   └── cerca/_index.md        # Pàgina de cerca (outputs: html, json)
+│   ├── projecte/_index.md     # El Projecte
+│   └── cerca/_index.md        # Cerca (HTML i dos índexs JSON)
 ├── assets/                    # Recursos que Hugo processa (site-level)
 │   └── images/
-│       ├── articles/          # 298 imatges d'article (900×450; hero a 720px, thumbs a 120px)
-│       └── publicacions/      # 35 logos de publicació (600px, servits directament)
+│       ├── articles/          # Imatges d'article (900×450; capçalera a 720 px, miniatures a 120 px)
+│       └── publicacions/      # Logos de publicació (600 px, servits directament)
 ├── themes/papersvells/        # El tema custom
 │   ├── layouts/
-│   │   ├── _default/          # baseof.html, single.html, list.html, taxonomy.html, 404.html
+│   │   ├── _default/          # baseof.html, single.html, list.html, taxonomy.html
+│   │   ├── 404.html
 │   │   ├── _partials/fitxa.html
 │   │   ├── index.html         # Portada (scroll infinit)
-│   │   ├── cerca/             # list.html (UI), list.json (índex cerca)
+│   │   ├── cerca/             # list.html, list.json, list.suggeriments.json
 │   │   ├── cronologia/list.html
 │   │   ├── projecte/list.html
 │   │   └── shortcodes/estadistiques.html
 │   └── assets/
 │       ├── css/               # main.css, header.css, cerca.css, cronologia.css
-│       └── js/                # menu.js, header-scroll.js, cerca.js, portada.js, cronologia.js, fitxa.js
+│       └── js/                # Scripts compartits i específics de cada pàgina
 ├── static/                    # Fitxers servits tal qual (sense processar)
 │   ├── fonts/                 # Alegreya (Regular, Italic, Medium, Bold, BoldItalic), Rubik Mono One, Alegreya-Sans
 │   ├── images/
 │   │   ├── autors/            # Fotos dels autors (webp, 240×240)
 │   │   ├── logo-horitzontal.webp, logo-vertical.webp, og-default.jpg
 │   │   └── lupa.webp, twpv.webp, wikipedia.webp, arca.webp, floritura.webp, rsslogo.webp
-│   ├── _headers, _redirects  # Cache-Control; 301 de paths antics (estàtics primer)
+│   ├── _headers, _redirects   # Fitxers heretats
 │   └── favicon.ico, apple-touch-icon.png, robots.txt, icon-*.png, icon.svg
 ├── .github/workflows/hugo.yml  # Desplegament a GitHub Pages
 ├── public/                    # Output del build (gitignore)
@@ -154,7 +159,7 @@ autors_citats: ["Nom A", "Nom B"]      # Array d'autors esmentats (no és taxono
 
 | Taxonomy       | Ús                                      | Ordenació         |
 |----------------|------------------------------------------|--------------------|
-| `autors`       | Per cognom (slug del directori)          | `Params.cognom` asc |
+| `autors`       | Fitxes d'autors                         | `Params.cognom` asc |
 | `publicacions` | Nom de la revista/diari                  | Alfabètica         |
 | `questions`    | Qüestions/debats (ex: Premi Crexells)   | Alfabètica         |
 | `categoria`    | Gènere de l'article (Assaig, Ressenya…) | Alfabètica         |
@@ -202,7 +207,7 @@ arca: "https://arca.bnc.cat/arcabib_pro/ca/consulta/registro.do?id=2321"
 ## Convencions de noms de fitxers
 
 - Articles: `YYYY-MM-DD_publicacio_autor_-_titol.md` (guions, sense accents al fitxer)
-- Imatges d'autors: `<slug-sense-accents>.webp` (mateix nom que el directori)
+- Imatges d'autors: `<slug-sense-accents>.webp`, a `static/images/autors/`
 - Imatges de publicacions: `<slug>.webp` — **600px d'ample** (es serveixen directament, sense
   resize de Hugo; exporta sempre els logos nous a 600px). Virolles a `assets/images/publicacions/`
 - Imatges d'articles: `<mateix-nom-del-fitxer-md>.webp` (900×450, a `assets/images/articles/`).
@@ -211,30 +216,32 @@ arca: "https://arca.bnc.cat/arcabib_pro/ca/consulta/registro.do?id=2321"
 
 ## IMPORTANT: carpetes de termes amb accents/apòstrofs
 
-La carpeta d'un terme (`content/autors/<nom>/`, `content/publicacions/<nom>/`) ha de tenir
-el nom **EXACTE del terme** tal com apareix als articles (ex: `Lluís Nicolau d'Olwer`,
-`Víctor Català`, `L'Amic de les arts`), amb accents i apòstrofs inclosos.
+Per crear una fitxa nova a `content/autors/` o `content/publicacions/`, copia el
+nom exacte del terme tal com apareix al front matter dels articles, amb els
+accents i els apòstrofs. Per exemple, `content/autors/Lluís Nicolau d'Olwer/`
+correspon a `/lluis-nicolau-dolwer/`.
 
-- L'URL es normalitza sol (`/lluis-nicolau-dolwer/`): Hugo treu accents i apòstrofs del path
-- Si la carpeta NO coincideix exactament amb el terme, Hugo pot NO adoptar l'`_index.md`
-  (bio, wikipedia, cognom) de forma no determinista — cada build "guanya" un subconjunt
-  aleatori — o fallar sempre. És un bug conegut de la lògica de termes+contingut
-- Per afegir un terma nou: copieu el nom EXACTE del terme des d'un article (front matter)
+El repositori també té fitxes amb carpetes que ja fan servir el slug, com
+`content/autors/josep-pla/`. Edita la fitxa existent i comprova al build
+que la URL, la biografia i la llista d'articles són les esperades.
 
 ## Layouts clau
 
+Rutes de fitxer relatives a `themes/papersvells/layouts/`:
+
 | Ruta                   | Layout                         | Què fa                              |
 |------------------------|--------------------------------|--------------------------------------|
-| `/`                    | `layouts/index.html`           | Portada, graella 4 columnes, scroll infinit |
-| `/_autor/`             | `taxonomy.html` (vista individual) | Header avatar + llista articles   |
-| `/publicacions/`       | `taxonomy.html` (vista global) | Graella de logos                     |
-| `/autors/`             | `taxonomy.html` (vista global) | Graella d'avatars circulars B/N      |
-| `/questions/`          | `taxonomy.html` (vista global) | Llista targetes amb anys             |
-| `/categoria/`          | `taxonomy.html` (vista global) | Llista targetes sense anys           |
-| `/article/`            | `single.html`                  | Article amb fitxa documental sticky  |
-| `/cerca/`              | `cerca/list.html` + `list.json`| Cerca client-side                   |
-| `/projecte/`           | `projecte/list.html`           | Pàgina estática amb estadístiques   |
-| `/404.html`            | `404.html` + `suggeriments.js` | «Potser buscaves»: compara el path amb `/cerca/suggeriments.json` (47 KB, Levenshtein) |
+| `/`                    | `index.html`                   | Portada, graella 4 columnes, scroll infinit |
+| `/josep-pla/`          | `_default/taxonomy.html` (vista individual) | Fitxa d'autor i articles |
+| `/publicacions/`       | `_default/taxonomy.html`       | Graella de logos                    |
+| `/autors/`             | `_default/taxonomy.html`       | Graella d'avatars circulars B/N     |
+| `/questions/`          | `_default/taxonomy.html`       | Llista de targetes amb anys         |
+| `/categoria/`          | `_default/taxonomy.html`       | Llista de targetes sense anys       |
+| `/<autor>/<article>/`  | `_default/single.html`         | Article amb fitxa documental        |
+| `/cerca/`              | `cerca/list.html`               | Cerca client-side                   |
+| `/cronologia/`         | `cronologia/list.html`          | Cronologia d'articles               |
+| `/projecte/`           | `projecte/list.html`            | El Projecte i xifres del catàleg    |
+| `/404.html`            | `404.html`                     | «Potser buscaves»: cerca rutes similars (Levenshtein) |
 
 ## CSS i JS
 
@@ -244,9 +251,9 @@ el nom **EXACTE del terme** tal com apareix als articles (ex: `Lluís Nicolau d'
 - **JS (`themes/papersvells/assets/js/`):** `principal.js` = concatenació de `menu.js` (hamburguesa)
   i `header-scroll.js` (hide on scroll), a totes les pàgines. Específics: `portada.js`,
   `cronologia.js`, `fitxa.js`, `cerca.js` (a `/cerca/` i 404) i `suggeriments.js` (només 404).
-  Minified + fingerprinted; només queda inline el `documentElement.classList.add('js')` del `<head>`.
-- **Índexs de cerca:** `/cerca/index.json` (2,2 MB, amb text complet, el carrega `cerca.js`) i
-  `/cerca/suggeriments.json` (47 KB, només URL+títol+secció, el carrega `suggeriments.js`).
+  Els fitxers JS es minifiquen i reben una empremta al nom.
+- **Índexs de cerca:** `/cerca/index.json` (text complet, el carrega `cerca.js`) i
+  `/cerca/suggeriments.json` (URL, títol i secció, el carrega `suggeriments.js`).
   Al 404 l'índex gros **no es demana** fins que l'usuari escriu (`data-cerca-diferida`).
 - **Font principal:** Alegreya (serif) + Rubik Mono One (metadades) + Alegreya-Sans (nav)
 - **Color accent:** `#973330` (vermell fosc)
@@ -262,10 +269,7 @@ Funciona 100% client-side:
 
 - L'ordenació de la portada és per `Params.publicat` (data de pujada al web), NO per `Date` (data històrica)
 - El camp `autors_citats` permet trobar articles on surt un autor esmentat (secció «Ha estat citat en…» de `taxonomy.html`)
-- El shortcode `{{< estadistiques >}}` mostra xifres del projecte (articles, autors, publicacions, període)
+- El shortcode `{{< estadistiques >}}` calcula les xifres del catàleg (articles,
+  autors, publicacions i període) a partir del contingut.
 - El theme NO té fitxer `theme.toml` ni `package.json` — és totalment custom
 - `.gitignore`: `public/`, `/resources/_gen/`, `/.hugo_build.lock`, `/skills-lock.json`. `public/` ja no es versiona
-- Script de desplegament (a la carpeta pare): `pujar-a-github.sh` (git add + commit + push)
-- L'Hugo local i el del workflow de GitHub Pages han d'anar lligats (`HUGO_VERSION = 0.164.0`)
-- El domini canònic, el `rel=canonical`, la redirecció de `www` i la
-  verificació de Search Console es documenten a «Domini, canonical i redireccions»
