@@ -1,4 +1,5 @@
 ---
+aliases: ["/tomas-garces/lexpansio-literaria-de-catalunya-2/"]
 title: "L’expansió literària de Catalunya"
 autors: ["Tomàs Garcés"]
 autors_citats: ["Josep Maria Junoy", "Josep Puig i Cadafalch", "Joan Estelrich"]

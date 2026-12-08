@@ -1,4 +1,5 @@
 ---
+aliases: ["/josep-carner/les-deeses-proscrites/"]
 title: "Les deesses proscrites"
 autors: ["Josep Carner"]
 publicacions: ["La Veu de Catalunya"]

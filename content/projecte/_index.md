@@ -1,5 +1,6 @@
 ---
 title: "El Projecte"
+aliases: ["/el-diari/"]
 ---
 
 Papers Vells és un recull d’articles de premsa catalana d’abans de la guerra.

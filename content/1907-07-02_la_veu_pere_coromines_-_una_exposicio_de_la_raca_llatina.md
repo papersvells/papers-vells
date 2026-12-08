@@ -1,4 +1,5 @@
 ---
+aliases: ["/pere-coromines/una-exposicio-de-raca-llatina/"]
 title: "Una Exposició de la raça llatina"
 autors: ["Pere Coromines"]
 publicacions: ["La Veu de Catalunya"]

@@ -1,4 +1,5 @@
 ---
+aliases: ["/josep-pla/lescala-de-lodi/"]
 title: "L’escala de l’odi"
 autors: ["Josep Pla"]
 publicacions: ["La Veu de Catalunya"]

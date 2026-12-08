@@ -1,4 +1,5 @@
 ---
+aliases: ["/prudenci-bertrana/la-celebritat-i-lextravagancia/"]
 title: "La celebritat i l’extravagància"
 autors: ["Prudenci Bertrana"]
 publicacions: ["La Veu de Catalunya"]

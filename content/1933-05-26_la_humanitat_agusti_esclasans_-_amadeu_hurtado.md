@@ -1,4 +1,5 @@
 ---
+aliases: ["/agusti-esclasans/amadeu-hurtado-2/"]
 title: "Amadeu Hurtado"
 autors: ["Agustí Esclasans"]
 autors_citats: ["Amadeu Hurtado", "Pere Coromines"]

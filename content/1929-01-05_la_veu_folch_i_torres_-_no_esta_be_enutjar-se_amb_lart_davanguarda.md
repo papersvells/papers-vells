@@ -1,4 +1,5 @@
 ---
+aliases: ["/joaquim-folch-i-torres/no-esta-be-denutjarse-contra-lart-davantguarda/"]
 title: "No està bé d’enutjar-se contra l’art d’avantguarda"
 autors: ["Joaquim Folch i Torres"]
 publicacions: ["La Veu de Catalunya"]

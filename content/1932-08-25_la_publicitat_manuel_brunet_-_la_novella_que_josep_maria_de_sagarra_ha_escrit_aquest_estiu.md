@@ -1,4 +1,5 @@
 ---
+aliases: ["/manuel-brunet/la-novella-que-josep-maria-de-sagarra-ha-escrit-aquest-estiu/"]
 title: "La novel·la que Josep Maria de Sagarra ha escrit aquest estiu"
 autors: ["Manuel Brunet"]
 autors_citats: ["Josep Carner", "Josep Maria de Sagarra"]

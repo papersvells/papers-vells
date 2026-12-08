@@ -1,4 +1,5 @@
 ---
+aliases: ["/rosa-maria-arquimbau/copets-a-lespatlla/"]
 title: "Copets a l’espatlla"
 autors: ["Rosa Maria Arquimbau"]
 publicacions: ["La Rambla"]

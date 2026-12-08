@@ -1,4 +1,5 @@
 ---
+aliases: ["/alexandre-plana/defensa-de-la-capsa-de-mistos-contra-lencenedor-automatic/"]
 title: "Defensa de la capsa de mistos contra l’encenedor automàtic"
 autors: ["Alexandre Plana"]
 publicacions: ["Picarol"]

@@ -1,4 +1,5 @@
 ---
+aliases: ["/carles-soldevila/un-parentesi-despontaneitat/"]
 title: "Un parèntesi d’espontaneïtat"
 autors: ["Carles Soldevila"]
 publicacions: ["La Publicitat"]

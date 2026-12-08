@@ -1,4 +1,5 @@
 ---
+aliases: ["/josep-maria-capdevila/lhome-utopic/"]
 title: "L’home utòpic"
 autors: ["Josep Maria Capdevila"]
 autors_citats: ["Joan Maragall"]

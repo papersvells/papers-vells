@@ -1,4 +1,5 @@
 ---
+aliases: ["/josep-maria-de-sagarra/any1915/"]
 title: "1915"
 autors: ["Josep Maria de Sagarra"]
 publicacions: ["Mirador"]

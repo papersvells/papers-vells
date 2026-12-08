@@ -1,4 +1,5 @@
 ---
+aliases: ["/josep-maria-planes/confidencies-dun-reporter/"]
 title: "Confidències d’un repòrter"
 autors: ["Josep Maria Planes"]
 autors_citats: ["Adrià Gual"]

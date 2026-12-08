@@ -1,4 +1,5 @@
 ---
+aliases: ["/just-cabot/lestil/"]
 title: "L’estil"
 autors: ["Just Cabot"]
 autors_citats: ["Manuel de Montoliu", "Josep Carner", "Josep Pla"]

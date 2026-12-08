@@ -1,4 +1,5 @@
 ---
+aliases: ["/josep-ganiguer/josep-pla-parla-del-seu-darrer-llibre-cambo/"]
 title: "Un interviu amb l’autor a Palafrugell"
 autors: ["Josep Ganiguer"]
 autors_citats: ["Amadeu Hurtado", "Antoni Rovira i Virgili", "Josep Pla"]

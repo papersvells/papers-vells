@@ -1,4 +1,5 @@
 ---
+aliases: ["/carles-riba/una-generacio-sense-novella/"]
 title: "Una generació sense novel·la"
 autors: ["Carles Riba"]
 autors_citats: ["Carles Soldevila", "Josep Carner", "Josep Maria Junoy", "Joan Puig i Ferreter", "Josep Pla", "Josep Maria de Sagarra", "Joan Maragall", "Alexandre Plana"]

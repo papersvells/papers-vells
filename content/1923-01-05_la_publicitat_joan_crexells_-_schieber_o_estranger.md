@@ -1,4 +1,5 @@
 ---
+aliases: ["/joan-crexells/el-schieber-i-lestranger/"]
 title: "El “Schieber” i l’estranger"
 autors: ["Joan Crexells"]
 publicacions: ["La Publicitat"]

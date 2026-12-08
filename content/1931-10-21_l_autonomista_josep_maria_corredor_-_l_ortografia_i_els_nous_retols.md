@@ -1,4 +1,5 @@
 ---
+aliases: ["/josep-maria-corredor/lortografia-i-els-nous-retols/"]
 title: "L’ortografia i els nous rètols"
 autors: ["Josep Maria Corredor"]
 publicacions: ["L'Autonomista"]

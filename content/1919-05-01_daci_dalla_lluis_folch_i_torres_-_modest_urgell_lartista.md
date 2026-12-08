@@ -1,4 +1,5 @@
 ---
+aliases: ["/lluis-folch-i-torres/modest-urgell-lartista/"]
 title: "Modest Urgell. L’artista"
 autors: ["Lluís Folch i Torres"]
 publicacions: ["D'ací i d'allà"]

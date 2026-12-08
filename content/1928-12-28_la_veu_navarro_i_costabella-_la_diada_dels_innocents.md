@@ -1,4 +1,5 @@
 ---
+aliases: ["/josep-navarro-i-costabella/la-diada-dinnocents/"]
 title: "La diada d’Innocents"
 autors: ["Josep Navarro i Costabella"]
 publicacions: ["La Veu de Catalunya"]

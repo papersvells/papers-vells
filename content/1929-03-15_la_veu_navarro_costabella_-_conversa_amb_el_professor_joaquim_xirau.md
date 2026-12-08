@@ -1,4 +1,5 @@
 ---
+aliases: ["/josep-navarro-i-costabella/conversa-amb-el-professor-joaquim-xirau-2/"]
 title: "Conversa amb el professor Joaquim Xirau"
 autors: ["Josep Navarro i Costabella"]
 autors_citats: ["Joaquim Xirau", "Josep Farran i Mayoral"]

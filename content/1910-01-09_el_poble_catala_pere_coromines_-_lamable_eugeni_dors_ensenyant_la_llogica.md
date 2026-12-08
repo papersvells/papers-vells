@@ -1,4 +1,5 @@
 ---
+aliases: ["/pere-coromines/lamable-eugeni-dors-ensenyant-la-llogica/"]
 title: "L’amable Eugeni d’Ors ensenyant la Llògica"
 autors: ["Pere Coromines"]
 autors_citats: ["Eugeni d'Ors"]

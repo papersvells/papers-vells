@@ -1,4 +1,5 @@
 ---
+aliases: ["/joan-crexells/la-historia-a-linreves/"]
 title: "La història a l’inrevés"
 autors: ["Joan Crexells"]
 publicacions: ["Revista de Catalunya"]

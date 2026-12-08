@@ -1,4 +1,5 @@
 ---
+aliases: ["/category/publicacions/helix/"]
 title: "Hèlix"
 bio: ""
 wikipedia: ""

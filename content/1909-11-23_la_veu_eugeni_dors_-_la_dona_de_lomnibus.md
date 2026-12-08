@@ -1,4 +1,5 @@
 ---
+aliases: ["/eugeni-dors/la-dona-omnibus/"]
 title: "La dona de l’òmnibus"
 autors: ["Eugeni d'Ors"]
 publicacions: ["La Veu de Catalunya"]

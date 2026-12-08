@@ -1,4 +1,5 @@
 ---
+aliases: ["/carles-riba/josep-pla-lhumor/"]
 title: "Josep Pla. L’humor"
 autors: ["Carles Riba"]
 autors_citats: ["Francesc Pujols", "Josep Pla", "Agustí Esclasans"]

@@ -1,4 +1,5 @@
 ---
+aliases: ["/raimon-casellas/lestatua-descoberta/"]
 title: "L’estàtua descoberta"
 autors: ["Raimon Casellas"]
 publicacions: ["La Veu de Catalunya"]

@@ -1,4 +1,5 @@
 ---
+aliases: ["/prudenci-bertrana/ni-amb-tot-lor-del-mon/"]
 title: "Ni amb tot l’or del món!"
 autors: ["Prudenci Bertrana"]
 publicacions: ["La Veu de Catalunya"]

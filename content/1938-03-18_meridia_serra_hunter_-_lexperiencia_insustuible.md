@@ -1,4 +1,5 @@
 ---
+aliases: ["/jaume-serra-i-hunter/lexperiencia-insubstituible/"]
 title: "L’experiència insubstituïble"
 autors: ["Jaume Serra Húnter"]
 publicacions: ["Meridià"]

@@ -1,4 +1,5 @@
 ---
+aliases: ["/josep-pla/no-ens-ve-pas-dun-any/"]
 title: "No ens ve pas d’un any…"
 autors: ["Josep Pla"]
 autors_citats: ["Manuel de Montoliu", "Josep Carner", "Josep Farran i Mayoral", "Eugeni d'Ors"]

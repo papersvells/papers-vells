@@ -1,4 +1,5 @@
 ---
+aliases: ["/anton-busquets-i-punset/lestudiant-de-can-tona/"]
 title: "L’estudiant de Ca’n Tona"
 autors: ["Anton Busquets i Punset"]
 publicacions: ["Joventut"]

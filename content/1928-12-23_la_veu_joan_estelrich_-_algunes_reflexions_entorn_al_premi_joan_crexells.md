@@ -1,4 +1,5 @@
 ---
+aliases: ["/joan-estelrich/entorn-del-premi-crexells-algunes-reflexions/"]
 title: "Algunes reflexions. Entorn del “Premi Crexells”"
 autors: ["Joan Estelrich"]
 autors_citats: ["Carles Riba", "Carles Soldevila", "Gaziel", "Carles Capdevila", "Josep Farran i Mayoral", "Josep Maria de Sagarra", "Prudenci Bertrana", "Agustí Esclasans", "Manuel Brunet"]

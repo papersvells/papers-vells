@@ -1,4 +1,5 @@
 ---
+aliases: ["/antoni-marti-monteys/anticapelleta/"]
 title: "Anticapelleta"
 autors: ["Antoni Martí i Monteys"]
 autors_citats: ["Josep Maria Junoy"]

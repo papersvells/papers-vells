@@ -1,4 +1,5 @@
 ---
+aliases: ["/category/publicacions/anti/"]
 title: "Anti"
 bio: ""
 wikipedia: ""

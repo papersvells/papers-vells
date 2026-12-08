@@ -1,4 +1,5 @@
 ---
+aliases: ["/ferran-soldevila/lepistolari-den-mila-i-fontanals/"]
 title: "L’epistolari d’En Milà i Fontanals"
 autors: ["Ferran Soldevila"]
 autors_citats: ["Lluís Nicolau d'Olwer"]

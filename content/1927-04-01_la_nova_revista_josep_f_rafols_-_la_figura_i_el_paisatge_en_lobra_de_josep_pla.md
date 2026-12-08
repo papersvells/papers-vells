@@ -1,4 +1,5 @@
 ---
+aliases: ["/josep-f-rafols/la-figura-i-el-paisatge-en-lobra-de-josep-pla/"]
 title: "La figura i el paisatge en l’obra de Josep Pla"
 autors: ["Josep F Ràfols"]
 autors_citats: ["Josep Carner", "Josep Pla", "Josep Maria de Sagarra"]

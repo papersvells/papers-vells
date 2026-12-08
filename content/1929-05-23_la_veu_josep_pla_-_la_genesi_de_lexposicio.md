@@ -1,4 +1,5 @@
 ---
+aliases: ["/josep-pla/la-genesi-de-lexposicio/"]
 title: "La gènesi de l’Exposició"
 autors: ["Josep Pla"]
 publicacions: ["La Veu de Catalunya"]

@@ -1,4 +1,5 @@
 ---
+aliases: ["/ferran-soldevila/lesperit-bellicos/"]
 title: "L’esperit bel·licós"
 autors: ["Ferran Soldevila"]
 publicacions: ["Revista de Catalunya"]

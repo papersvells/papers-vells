@@ -1,4 +1,5 @@
 ---
+aliases: ["/gaziel/henri-bergson-o-la-decadencia-datenes/"]
 title: "Henri Bergson o la decadència d’Atenes"
 autors: ["Gaziel"]
 publicacions: ["La Veu de Catalunya"]

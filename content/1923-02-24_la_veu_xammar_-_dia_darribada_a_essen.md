@@ -1,4 +1,5 @@
 ---
+aliases: ["/eugeni-xammar/dia-darribada-a-essen/"]
 title: "Dia d’arribada a Essen"
 autors: ["Eugeni Xammar"]
 publicacions: ["La Veu de Catalunya"]

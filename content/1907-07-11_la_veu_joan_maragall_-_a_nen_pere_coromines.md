@@ -1,4 +1,5 @@
 ---
+aliases: ["/joan-maragall/a-nen-pere-coromines/"]
 title: "A n’en Pere Coromines"
 autors: ["Joan Maragall"]
 autors_citats: ["Pere Coromines"]

@@ -1,4 +1,5 @@
 ---
+aliases: ["/francesc-mirabent/lestetica-disciplina-filosofica/"]
 title: "L’estètica, disciplina filosòfica"
 autors: ["Francesc Mirabent"]
 publicacions: ["Revista de Catalunya"]

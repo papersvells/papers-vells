@@ -1,4 +1,5 @@
 ---
+aliases: ["/eugeni-xammar/de-la-nova-guerra-a-la-nova-pau-2/"]
 title: "De la nova guerra a la nova pau II"
 autors: ["Eugeni Xammar"]
 publicacions: ["La Veu de Catalunya"]

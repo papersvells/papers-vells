@@ -1,4 +1,5 @@
 ---
+aliases: ["/josep-maria-de-sagarra/la-por-a-la-novella/"]
 title: "La por a la novel·la"
 autors: ["Josep Maria de Sagarra"]
 publicacions: ["La Publicitat"]

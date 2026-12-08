@@ -1,4 +1,5 @@
 ---
+aliases: ["/josep-navarro-i-costabella/el-problema-economic-del-novellista/"]
 title: "El problema econòmic del novel·lista"
 autors: ["Josep Navarro i Costabella"]
 publicacions: ["La Veu de Catalunya"]

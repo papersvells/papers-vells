@@ -1,4 +1,5 @@
 ---
+aliases: ["/joan-crexells/sobre-les-emocions-de-laire/"]
 title: "Sobre les emocions de l’aire"
 autors: ["Joan Crexells"]
 publicacions: ["La Publicitat"]

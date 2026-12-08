@@ -1,4 +1,5 @@
 ---
+aliases: ["/lluis-nicolau-d-olwer/lucreci-en-catala/"]
 title: "Lucreci en català"
 autors: ["Lluís Nicolau d'Olwer"]
 autors_citats: ["Joaquim Balcells", "Joan Estelrich"]

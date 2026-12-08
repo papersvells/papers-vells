@@ -1,4 +1,5 @@
 ---
+aliases: ["/eugeni-xammar/locupacio-duna-ciutat/"]
 title: "L’ocupació d’una ciutat"
 autors: ["Eugeni Xammar"]
 publicacions: ["La Veu de Catalunya"]

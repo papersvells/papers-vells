@@ -1,4 +1,5 @@
 ---
+aliases: ["/jeroni-de-moragas/stravinski-a-lateneu/"]
 title: "Stravinski a l’Ateneu"
 autors: ["Jeroni de Moragas"]
 publicacions: ["La Publicitat"]

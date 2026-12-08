@@ -1,4 +1,5 @@
 ---
+aliases: ["/joan-crexells/la-importancia-del-vuitcents-catala/"]
 title: "La importància del vuit-cents català"
 autors: ["Joan Crexells"]
 autors_citats: ["Carles Riba", "Josep Maria Capdevila", "Jaume Serra Húnter", "Eugeni d'Ors"]

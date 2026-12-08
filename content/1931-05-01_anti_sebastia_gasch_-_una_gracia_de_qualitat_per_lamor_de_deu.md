@@ -1,4 +1,5 @@
 ---
+aliases: ["/sebastia-gasch/una-gracia-de-qualitat-per-lamor-de-deu/"]
 title: "Una gràcia de qualitat, per l’amor de Déu!"
 autors: ["Sebastià Gasch"]
 autors_citats: ["Francesc Pujols", "Francesc Domingo"]

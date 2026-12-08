@@ -1,4 +1,5 @@
 ---
+aliases: ["/carles-soldevila/cursa-vers-labsurd/"]
 title: "Cursa vers l’absurd"
 autors: ["Carles Soldevila"]
 publicacions: ["La Publicitat"]

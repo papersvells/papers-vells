@@ -1,4 +1,5 @@
 ---
+aliases: ["/miquel-duran-i-tortajada/les-nostres-penyes-literaries-la-den-guimera/"]
 title: "Les nostres penyes literàries: La d’En Guimerà"
 autors: ["Miquel Duran i Tortajada"]
 autors_citats: ["Carles Capdevila"]

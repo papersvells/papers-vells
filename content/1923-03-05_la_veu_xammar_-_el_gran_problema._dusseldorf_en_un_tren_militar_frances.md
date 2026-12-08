@@ -1,4 +1,5 @@
 ---
+aliases: ["/eugeni-xammar/el-gran-problema-dessen-a-dusseldorf-en-un-tren-militar-frances/"]
 title: "El gran problema. D’Essen a Düsseldorf en un tren militar francès"
 autors: ["Eugeni Xammar"]
 publicacions: ["La Veu de Catalunya"]

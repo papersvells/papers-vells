@@ -1,4 +1,5 @@
 ---
+aliases: ["/robert-gerhard/la-musica-a-la-cort-dalfons-iv-el-magnanim/"]
 title: "La música a la cort d’Alfons IV el Magnànim"
 autors: ["Robert Gerhard"]
 publicacions: ["Mirador"]

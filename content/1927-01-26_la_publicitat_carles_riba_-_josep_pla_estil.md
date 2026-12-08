@@ -1,4 +1,5 @@
 ---
+aliases: ["/carles-riba/josep-pla-lestil/"]
 title: "Josep Pla. L’estil"
 autors: ["Carles Riba"]
 autors_citats: ["Francesc Pujols", "Josep Pla"]

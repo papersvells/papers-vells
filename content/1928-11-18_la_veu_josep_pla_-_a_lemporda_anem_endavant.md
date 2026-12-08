@@ -1,4 +1,5 @@
 ---
+aliases: ["/josep-pla/a-lemporda-anem-endavant/"]
 title: "A l’Empordà anem endavant"
 autors: ["Josep Pla"]
 publicacions: ["La Veu de Catalunya"]

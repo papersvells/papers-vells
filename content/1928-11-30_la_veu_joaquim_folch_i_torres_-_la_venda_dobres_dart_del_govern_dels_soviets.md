@@ -1,4 +1,5 @@
 ---
+aliases: ["/joaquim-folch-i-torres/la-venda-dobres-dart-del-govern-dels-soviets/"]
 title: "La venda d’obres d’art del Govern dels Soviets"
 autors: ["Joaquim Folch i Torres"]
 publicacions: ["La Veu de Catalunya"]

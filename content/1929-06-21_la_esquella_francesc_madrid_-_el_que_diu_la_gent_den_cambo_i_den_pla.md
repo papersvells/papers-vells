@@ -1,4 +1,5 @@
 ---
+aliases: ["/francesc-madrid/el-que-diu-la-gent-den-cambo-i-den-pla/"]
 title: "El que diu la gent d’en Cambó i d’en Pla"
 autors: ["Francesc Madrid"]
 autors_citats: ["Antoni Rovira i Virgili", "Josep Pla", "Josep Maria de Sagarra", "Joan Estelrich"]

@@ -1,4 +1,5 @@
 ---
+aliases: ["/tomas-garces/una-resposta-a-eugeni-dors/"]
 title: "Una resposta a Eugeni d’Ors"
 autors: ["Tomàs Garcés"]
 autors_citats: ["Josep Carner", "Josep Maria de Sagarra", "Eugeni d'Ors", "Joan Maragall"]

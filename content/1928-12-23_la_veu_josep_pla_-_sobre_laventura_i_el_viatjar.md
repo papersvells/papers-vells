@@ -1,4 +1,5 @@
 ---
+aliases: ["/josep-pla/sobre-laventura-i-el-viatjar/"]
 title: "Sobre l’aventura i el viatjar"
 autors: ["Josep Pla"]
 publicacions: ["La Veu de Catalunya"]

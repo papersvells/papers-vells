@@ -1,4 +1,5 @@
 ---
+aliases: ["/joan-cortes/lescultor-manolo/"]
 title: "L’escultor Manolo"
 autors: ["Joan Cortés"]
 publicacions: ["Mirador"]

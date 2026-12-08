@@ -1,4 +1,5 @@
 ---
+aliases: ["/carles-riba/in-memoriam-joaquim-folguera/"]
 title: "In Memoriam"
 autors: ["Carles Riba"]
 autors_citats: ["Joaquim Folguera"]

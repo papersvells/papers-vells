@@ -7,6 +7,7 @@ date: 1923-01-12
 categoria: "Opinió"
 publicat: 2024-05-15
 slug: "josep-pla/en-comencar-l-any-nou-el-bon-vell-temps-de-l-absolutisme"
+aliases: ["/josep-pla/en-comencar-lany-nou-el-bon-vell-temps-de-labsolutisme/"]
 draft: false
 image: "1923-01-12_la_publicitat_josep_pla_-_en_comencar_lany_nou_el_bon_vell_temps_de_labsolutisme.webp"
 ---

@@ -1,4 +1,5 @@
 ---
+aliases: ["/josep-navarro-i-costabella/no-podem-tenir-novella/"]
 title: "No podem tenir novel·la?"
 autors: ["Josep Navarro i Costabella"]
 publicacions: ["La Veu de Catalunya"]

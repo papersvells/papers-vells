@@ -1,4 +1,5 @@
 ---
+aliases: ["/j-v-foix/lavantguardisme/"]
 title: "L’avantguardisme"
 autors: ["J V Foix"]
 autors_citats: ["Carles Soldevila"]

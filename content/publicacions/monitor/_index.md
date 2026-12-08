@@ -1,4 +1,5 @@
 ---
+aliases: ["/category/publicacions/monitor/"]
 title: "Monitor"
 bio: ""
 wikipedia: ""

@@ -1,4 +1,5 @@
 ---
+aliases: ["/joaquim-torres-garcia/levolucio-de-la-pintura-a-catalunya-en-el-darrer-quart-de-sigle/"]
 title: "L’evolució de la pintura a Catalunya en el darrer quart de sigle"
 autors: ["Joaquim Torres-García"]
 publicacions: ["La Revista"]

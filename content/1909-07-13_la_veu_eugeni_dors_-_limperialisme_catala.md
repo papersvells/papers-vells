@@ -1,4 +1,5 @@
 ---
+aliases: ["/eugeni-dors/limperialisme-catala/"]
 title: "L’imperialisme català"
 autors: ["Eugeni d'Ors"]
 publicacions: ["La Veu de Catalunya"]

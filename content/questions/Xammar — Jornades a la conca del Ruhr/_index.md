@@ -1,4 +1,5 @@
 ---
+aliases: ["/eugeni-xammar/jornades-a-la-conca-del-ruhr/"]
 title: "Xammar — Jornades a la conca del Ruhr"
 bio: |
   El gener de 1923, França i Bèlgica van ocupar la conca del Ruhr per

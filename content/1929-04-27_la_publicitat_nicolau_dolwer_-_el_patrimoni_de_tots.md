@@ -1,4 +1,5 @@
 ---
+aliases: ["/lluis-nicolau-d-olwer/el-patrimoni-de-tots/"]
 title: "El patrimoni de tots"
 autors: ["Lluís Nicolau d'Olwer"]
 publicacions: ["La Publicitat"]
