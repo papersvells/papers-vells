@@ -41,7 +41,6 @@
  
   /* Mides de text */
   --text-xs:   0.85rem;  /* textos molt petits: etiquetes, meta, dates */
-  --text-ss:   1.0rem;
   --text-base: 1.1rem;   /* mida base del body — tot escala des d'aquí */
   --text-sm:   1.2rem;   /* textos secundaris: autor, publicació, nav */
   --text-m:    1.3rem;
@@ -230,13 +229,6 @@ h2 { font-size: var(--text-2xl); }
 h3 { font-size: var(--text-xl);  }
 h4 { font-size: var(--text-lg);  }
 
-/* Línia divisòria ornamental */
-.rule {
-  border: none;
-  border-top: 1px solid var(--color-border);
-  margin: var(--space-md) 0;
-}
-
 /* ── Línia divisòria a la pàgina individual de terme ───────── */
 .rule--term {
   margin: var(--space-md) 0 var(--space-lg);
@@ -263,13 +255,6 @@ h4 { font-size: var(--text-lg);  }
   background: var(--color-paper);
   margin-bottom: -1.4rem;
   position: relative;
-}
-
-.rule--citats {
-  height: 1px;
-  background: var(--color-border);
-  border: none;
-  margin-block: var(--space-xl);
 }
 
 /* ── Floritura separadora de seccions (fitxa d'autor) ─────── */
@@ -489,13 +474,6 @@ a:hover .wikipedia-icon {
   background: var(--color-paper);
 }
 
-.article-byline__publication {
-  font-family: 'Rubik', sans-serif;
-  font-size: var(--text-xs);
-  word-spacing: -0.2em;
-  color: var(--color-accent);
-}
-
 .article-hero__title--sota {
   font-size: clamp(1.6rem, 4vw, var(--text-3xl));
   font-weight: 500;
@@ -505,33 +483,12 @@ a:hover .wikipedia-icon {
   text-wrap: balance;
 }
 
-.article-byline {
-  display: flex;
-  align-items: center;
-  gap: var(--space-md);
-  margin-bottom: var(--space-sm);
-}
-
 .article-byline__avatar {
   width: 80px;
   height: 80px;
   border-radius: 50%;
   object-fit: cover;
   flex-shrink: 0;
-}
-
-.article-byline__name {
-  font-size: var(--text-xl);
-  font-weight: 400;
-  font-style: italic;
-  line-height: 2;
-  margin-bottom: var(--space-xs);
-}
-
-.article-byline__data {
-  font-size: var(--text-sm);
-  color: var(--color-accent);
-  margin-top: -1rem;
 }
 
 /* Cos tipogràfic compartit: cos d'un article i pàgines estàtiques.
@@ -1687,10 +1644,7 @@ html.js .card-hidden {
     margin-top: 0;
     margin-bottom: 0;
   }
-  .article-byline { flex-wrap: wrap; }
   .article-byline__avatar { width: 80px; height: 80px; }
-  .article-byline__name { font-size: var(--text-md); margin-top: 0.5rem; }
-  .article-byline__data { margin-top: -1.2rem; }
 
   .articles-grid {
     column-count: 1;
@@ -1813,27 +1767,6 @@ html.js .card-hidden {
 
   .questio-card__anys {
     letter-spacing: -0.08em;
-    font-size: var(--text-xs);
-  }
-
-  .questio-item a {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: var(--space-xs);
-    padding: var(--space-sm) var(--space-xs);
-  }
-
-  .questio-item__num {
-    width: auto;
-    font-size: var(--text-md);
-  }
-
-  .questio-item__title {
-    font-size: var(--text-lg);
-    line-height: 1.2;
-  }
-
-  .questio-item__count {
     font-size: var(--text-xs);
   }
 
