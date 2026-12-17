@@ -107,7 +107,7 @@ papersvells/
 │   │   ├── _default/          # baseof.html, single.html, list.html, taxonomy.html
 │   │   ├── 404.html
 │   │   ├── _partials/fitxa.html
-│   │   ├── index.html         # Portada (scroll infinit)
+│   │   ├── index.html         # Portada (reveal en scroll)
 │   │   ├── cerca/             # list.html, list.json, list.suggeriments.json
 │   │   ├── cronologia/list.html
 │   │   ├── projecte/list.html
@@ -230,7 +230,7 @@ Rutes de fitxer relatives a `themes/papersvells/layouts/`:
 
 | Ruta                   | Layout                         | Què fa                              |
 |------------------------|--------------------------------|--------------------------------------|
-| `/`                    | `index.html`                   | Portada, graella 4 columnes, scroll infinit |
+| `/`                    | `index.html`                   | Portada, graella 4 columnes, reveal en scroll |
 | `/josep-pla/`          | `_default/taxonomy.html` (vista individual) | Fitxa d'autor i articles |
 | `/publicacions/`       | `_default/taxonomy.html`       | Graella de logos                    |
 | `/autors/`             | `_default/taxonomy.html`       | Graella d'avatars circulars B/N     |

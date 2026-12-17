@@ -12,7 +12,7 @@
 
   El JS de cerca llegeix aquest fitxer una sola vegada i el
   guarda en memòria. A partir d'aquí filtra localment amb
-  String.includes(), instantani per 296 articles.
+  String.includes(), instantani per 298 articles.
 
   ACTIVACIÓ:
   Per què Hugo generi aquest fitxer, cal:

@@ -6,7 +6,7 @@
   pugui suggerir l'article (o autor, o publicació) més semblant
   a l'adreça que ha fallat.
 
-  Pes: ~35 KB, contra els 2,2 MB de /cerca/index.json (que porta
+  Pes: ~47 KB, contra els 2,2 MB de /cerca/index.json (que porta
   el text complet de cada article per a la cerca).
 
   Camps:

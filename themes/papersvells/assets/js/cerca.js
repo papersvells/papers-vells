@@ -51,7 +51,7 @@
   // ─── Carrega de l'índex ──────────────────────────────────
   // A la pàgina 404 no es demana l'índex complet (2,2 MB) fins que
   // l'usuari comença a escriure: allà ja hi ha les suggerències, que
-  // només pesen 35 KB. A /cerca/ es carrega de seguida.
+  // només pesen 47 KB. A /cerca/ es carrega de seguida.
   let carregant = null;
 
   function carregaIndex() {

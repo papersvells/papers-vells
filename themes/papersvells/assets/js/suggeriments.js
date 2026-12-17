@@ -2,7 +2,7 @@
    SUGGERIMENTS.JS — «Potser buscaves» per a la pàgina 404
    ═══════════════════════════════════════════════════════════
    Agafa l'adreça que ha fallat, la compara amb tots els articles,
-   autors i publicacions de /cerca/suggeriments.json (uns 35 KB) i
+   autors i publicacions de /cerca/suggeriments.json (uns 47 KB) i
    proposa els més semblants.
 
    La comparació normalitza accents, majúscules i guions, i després

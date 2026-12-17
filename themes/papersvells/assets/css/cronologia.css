@@ -3,12 +3,6 @@
    ============================================================= */
 
 /* ── 1. HERO ─────────────────────────────────────────────── */
-.crono-hero__sub {
-  font-family: 'Rubik', sans-serif;
-  letter-spacing: 0.03em;
-  color: var(--color-accent);
-}
-
 .crono-intro {
   text-align: center;
   margin-bottom: var(--space-xl);
