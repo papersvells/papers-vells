@@ -29,7 +29,6 @@ capitalizeListTitles = false
 [taxonomies]
   autors       = 'autors'
   publicacions = 'publicacions'
-  tags         = 'tags'
   categoria    = 'categoria'
   questions    = 'questions'
 

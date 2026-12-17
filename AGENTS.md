@@ -67,9 +67,9 @@ que es conserven el camí i la consulta:
 curl -sSI 'https://www.papersvells.cat/cerca/?q=pla'
 ```
 
-`static/_redirects` i `static/_headers` són fitxers heretats. No hi confiïs
-per configurar el desplegament actual; per exemple, `/el-diari/` respon `404`
-tot i que `_redirects` hi declara un `301` cap a `/projecte/`.
+`static/_headers` és un fitxer heretat. No hi confiïs per configurar el
+desplegament actual: GitHub Pages no l'aplica. Les redireccions d'URL antigues
+es resolen amb els `aliases` de Hugo.
 
 ## Documentació de Hugo (Context7)
 
@@ -121,7 +121,7 @@ papersvells/
 │   │   ├── autors/            # Fotos dels autors (webp, 240×240)
 │   │   ├── logo-horitzontal.webp, logo-vertical.webp, og-default.jpg
 │   │   └── lupa.webp, twpv.webp, wikipedia.webp, arca.webp, floritura.webp, rsslogo.webp
-│   ├── _headers, _redirects   # Fitxers heretats
+│   ├── _headers               # Fitxer heretat (GitHub Pages no l'aplica)
 │   └── favicon.ico, apple-touch-icon.png, robots.txt, icon-*.png, icon.svg
 ├── .github/workflows/hugo.yml  # Desplegament a GitHub Pages
 ├── public/                    # Output del build (gitignore)
@@ -163,7 +163,6 @@ autors_citats: ["Nom A", "Nom B"]      # Array d'autors esmentats (no és taxono
 | `publicacions` | Nom de la revista/diari                  | Alfabètica         |
 | `questions`    | Qüestions/debats (ex: Premi Crexells)   | Alfabètica         |
 | `categoria`    | Gènere de l'article (Assaig, Ressenya…) | Alfabètica         |
-| `tags`         | Etiquetes (poc usat)                     | Alfabètica         |
 
 ## Estructura d'un autor
 

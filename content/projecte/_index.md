@@ -16,5 +16,5 @@ Tots els articles han estat obtinguts de la pàgina de la Biblioteca Nacional de
 
 [![ARCA|BNC](/images/arca.webp)](https://www.bnc.cat/digital/arca)
 
-<hr class="rule-term">
+<hr class="rule--term">
 {{< estadistiques >}}
